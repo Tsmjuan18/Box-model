@@ -1,0 +1,196 @@
+*{
+    margin:0;
+    padding: 0;
+    font-family: "Rubik" ;
+    box-sizing: border-box;
+    
+}
+.logo{
+    color: white;
+    font-weight: 700
+}
+.encabezado{
+  background-color: #4d4c4c;
+  display: flex;/* todos los elementos dentro se vuelven “ítems flexibles”*/
+  justify-content: space-between;/* Poner el primer valor a la izquierda y el resto a la derecha*/
+  align-items: center;
+  padding: 40px   50px;
+  font-size: 30px;  
+}
+
+.menu a{
+    text-decoration: none; /*  Esto quita la línea debajo de los link */
+    color: white;
+    padding-right: 15px;
+}
+nav a:hover{/* Esto pone color al texto cuando pasa por encima el cursor */
+    color: rgb(95, 14, 14);
+}
+body{
+    background-image: url(../Assets/Images/skillet.jpg);/* Para poner la direccion de la imagen */
+    /* si la imagen es pequeña, poner esto para que no se repita */
+    background-position: center; /*la imagen se centra tanto horizontal como verticalmente.*/
+    background-attachment: fixed;/*la imagen permanece fija, y el contenido se mueve encima de ella (como un efecto de parallax).*/
+    background-size: cover;/*la imagen se amplía o recorta para cubrir toda la pantalla, sin dejar espacios vacíos.
+                            (A veces se recorta una parte para mantener la proporción.)*/
+}
+.menu-principal{
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px 40px;
+}
+.cuadro-historia{
+    margin-top: 120px;/*deja un espacio desde arriba de 120px*/
+  background-color:#38383895;  /* Fondo oscuro translúcido */
+  padding: 50px;
+  border-radius: 20px;
+  max-width: 700px;/*tamaño que va tener el ancho*/
+  text-align: center; /* Alinea el texto al centro */
+  color: white;
+}
+.cuadro-historia p{
+    text-align: justify;
+}
+.cuadro-index{
+  margin-top: 120px;/*deja un espacio desde arriba de 120px*/
+  background-color:#38383895;  /* Fondo oscuro translúcido */
+  padding: 50px;
+  border-radius: 20px;
+  max-width: 700px;/*tamaño que va tener el ancho*/
+  text-align: center; /* Alinea el texto al centro */
+  color: white;
+}
+.cuadro-index p{
+    text-align: justify;
+
+}
+.cuadro-album{
+      margin-top: 120px;/*deja un espacio desde arriba de 120px*/
+  background-color:#38383895;  /* Fondo oscuro translúcido */
+  padding: 50px;
+  border-radius: 20px;
+  max-width: 2000px;/*tamaño que va tener el ancho*/
+  text-align: center; /* Alinea el texto al centro */
+  color: white;
+}
+
+.menu-principal h1{
+    padding: 35px;
+    font-size: 70px;
+}
+.menu-principal p{
+    font-size: 23px  ;
+}
+.boton {
+  display: block;/*Ocupa todo el ancho disponible por defecto.*/
+
+  width: fit-content;/*Si el texto dice “Entrar”, el botón tendrá el ancho exacto de esa palabra 
+  (más el padding que le pongas)*/
+
+  margin: 20px auto; /*20px → margen superior e inferior. 
+  auto → hace que los márgenes izquierdo y derecho sean automáticos, 
+  lo que centra el bloque horizontalmente dentro de su contenedor.*/
+
+  padding: 20px 25px;
+  text-decoration: none;/*  Esto quita la línea debajo de los link */
+  color: rgb(255, 255, 255);
+  background-color: #4d4c4c;
+  border-radius: 8px;
+  font-size: 15px;
+}
+.album-skillet{
+     display: flex;
+  justify-content: center; /* centra las imágenes horizontalmente */
+  align-items: center;     /* alinea verticalmente */
+  gap: 20px;  
+}
+
+.img1{
+    display: block;
+    width: 1000px;   /* o el tamaño que quieras */
+    height: 250px;
+    background-image: url(../Assets/Images/IMG3.jpg);
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    
+    
+}
+
+.img2{
+    display: block;
+    background-image: url(../Assets/Images/img2.jpeg);
+    width: 1000px;   /* o el tamaño que quieras */
+    height: 250px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.img3{
+    display: block;
+    background-image: url(../Assets/Images/rise.jpg);
+    width: 1000px;   /* o el tamaño que quieras */
+    height: 250px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.img4{
+    background-image: url(../Assets/Images/img.jpg);
+    display: block;
+    width: 1000px;   /* o el tamaño que quieras */
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+}
+.menu-principal h1{
+    padding: 35px;
+    font-size: 70px;
+}
+.menu-principal p{
+    font-size: 23px  ;
+}
+.redes-sociales{
+  display: flex;
+  justify-content: center; /* centra las imágenes horizontalmente */
+  align-items: center;     /* alinea verticalmente */
+  gap: 20px;
+}
+    
+.instagram{
+    display: block;
+    background-image: url(../Assets/Images/ig.jpg);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.youtube{
+     display: block;
+    background-image: url(../Assets/Images/youtubejpg.jpg);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+.twitter{
+      display: block;
+    background-image: url(../Assets/Images/x.jpg);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
